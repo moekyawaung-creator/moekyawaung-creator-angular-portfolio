@@ -1,0 +1,7 @@
+angular-portfolio/
+├─ src/app/
+│  ├─ app.component.ts
+│  ├─ app.component.html
+│  └─ app.component.css
+├─ angular.json
+└─ package.json
